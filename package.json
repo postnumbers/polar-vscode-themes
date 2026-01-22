@@ -1,0 +1,33 @@
+{
+  "name": "polar-themes",
+  "displayName": "Polar Themes",
+  "description": "A fork of Arctic Ice Studio's Nord theme to provide more differentiation in markdown. Both gray and dark backgrounds are included.",
+  "publisher": "Postnumbers",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/postnumbers/polar-vscode-themes.git"
+  },
+  "license": "MIT",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Polar",
+        "uiTheme": "vs-dark",
+        "path": "./themes/polar-color-theme.json"
+      },
+      {
+        "label": "Polar Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/polar-night-color-theme.json"
+      }
+    ]
+  }
+}
